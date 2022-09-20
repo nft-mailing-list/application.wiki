@@ -32,3 +32,4 @@ This will deploy the frontend of the application so that users can interact with
 
 ![Screenshot 2022-09-20 at 23 46 45](https://user-images.githubusercontent.com/2313704/191378418-5928f9a4-8527-4674-a5f6-d94a90655b36.png)
 
+(For instructions on what/where to get these secret values, check [the table in the `README.md` file](https://github.com/nft-mailing-list/application#application)
