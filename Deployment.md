@@ -28,8 +28,12 @@ This will deploy the frontend of the application so that users can interact with
 | [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fnft-mailing-list%2Fapplication&env=NEXTAUTH_SECRET,NEXTAUTH_URL,DB_URL,RPC_NODE,NEXT_PUBLIC_ENABLE_TESTNETS,NEXT_PUBLIC_SITE_TITLE,NEXT_PUBLIC_ALCHEMY_API_KEY,NEXT_PUBLIC_EVM_CHAIN_ID,NEXT_PUBLIC_EVM_NFT_CONTRACT_ADDRESS,NEXT_PUBLIC_ADMIN_ADDRESS,MAILGUN_PRIVATE_API_KEY,MAILGUN_API_DOMAIN,MAILGUN_FROM_EMAIL&build-command=vercel-build) 	| ~$0/month 	|
 |----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|-----------	|
 
+Vercel will prompt you to fork this project under your own namespace, you can enter whatever you want in this first input box, but keep it meaningful.
+
 ![Screenshot 2022-09-20 at 23 43 35](https://user-images.githubusercontent.com/2313704/191378068-9092a2a4-cd24-494c-b049-aaeeda4b310f.png)
+
+Now you'll need to enter the environmental variables. For instructions on what/where to get these secret values, check [the table in the `README.md` file](https://github.com/nft-mailing-list/application#application)
 
 ![Screenshot 2022-09-20 at 23 46 45](https://user-images.githubusercontent.com/2313704/191378418-5928f9a4-8527-4674-a5f6-d94a90655b36.png)
 
-(For instructions on what/where to get these secret values, check [the table in the `README.md` file](https://github.com/nft-mailing-list/application#application)
+Once you've set that up and deploy, Vercel will prompt you of a successful deployment and you'll be able to navigate to the app. (ie: https://nft-mailing-list-test-824d.vercel.app/)
