@@ -6,7 +6,8 @@ The database is needed to have persistent storage for the application. We can 1-
 
 You can click this button to setup a PostgresSQL server on Heroku (it is free until November 28th, 2022, then it is $9/month/min).
 
-[![Deploy to Heroku](https://www.herokucdn.com/deploy/button.svg)](https://dashboard.heroku.com/new?template=https%3A%2F%2Fgithub.com%2Fnft-mailing-list%2Finit-database-heroku) ($9/month after 2022-11-28)
+| [![Deploy to Heroku](https://www.herokucdn.com/deploy/button.svg)](https://dashboard.heroku.com/new?template=https%3A%2F%2Fgithub.com%2Fnft-mailing-list%2Finit-database-heroku) 	| $9/month after 2022-11-28 	|
+|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|---------------------------	|
 
 <img width="697" alt="Screenshot 2022-09-14 at 21 53 51" src="https://user-images.githubusercontent.com/2313704/190260612-e07a2451-dbe1-4f5a-95a3-7bcf7b5fd2be.png">
 
@@ -24,8 +25,10 @@ We want to copy the value of this (the string starting with `postgres://`) so th
 
 This will deploy the frontend of the application so that users can interact with it and prove ownership of an NFT to sign up to your mailing list.
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fnft-mailing-list%2Fapplication&env=NEXTAUTH_SECRET,NEXTAUTH_URL,DB_URL,RPC_NODE,NEXT_PUBLIC_ENABLE_TESTNETS,NEXT_PUBLIC_SITE_TITLE,NEXT_PUBLIC_ALCHEMY_API_KEY,NEXT_PUBLIC_EVM_CHAIN_ID,NEXT_PUBLIC_EVM_NFT_CONTRACT_ADDRESS,NEXT_PUBLIC_ADMIN_ADDRESS,MAILGUN_PRIVATE_API_KEY,MAILGUN_API_DOMAIN,MAILGUN_FROM_EMAIL&build-command=vercel-build) (~$0/month)
+| [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fnft-mailing-list%2Fapplication&env=NEXTAUTH_SECRET,NEXTAUTH_URL,DB_URL,RPC_NODE,NEXT_PUBLIC_ENABLE_TESTNETS,NEXT_PUBLIC_SITE_TITLE,NEXT_PUBLIC_ALCHEMY_API_KEY,NEXT_PUBLIC_EVM_CHAIN_ID,NEXT_PUBLIC_EVM_NFT_CONTRACT_ADDRESS,NEXT_PUBLIC_ADMIN_ADDRESS,MAILGUN_PRIVATE_API_KEY,MAILGUN_API_DOMAIN,MAILGUN_FROM_EMAIL&build-command=vercel-build) 	| ~$0/month 	|
+|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|-----------	|
 
 ![Screenshot 2022-09-20 at 23 43 35](https://user-images.githubusercontent.com/2313704/191378068-9092a2a4-cd24-494c-b049-aaeeda4b310f.png)
 
+![Screenshot 2022-09-20 at 23 46 45](https://user-images.githubusercontent.com/2313704/191378418-5928f9a4-8527-4674-a5f6-d94a90655b36.png)
 
