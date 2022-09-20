@@ -25,3 +25,7 @@ We want to copy the value of this (the string starting with `postgres://`) so th
 This will deploy the frontend of the application so that users can interact with it and prove ownership of an NFT to sign up to your mailing list.
 
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fnft-mailing-list%2Fapplication&env=NEXTAUTH_SECRET,NEXTAUTH_URL,DB_URL,RPC_NODE,NEXT_PUBLIC_ENABLE_TESTNETS,NEXT_PUBLIC_SITE_TITLE,NEXT_PUBLIC_ALCHEMY_API_KEY,NEXT_PUBLIC_EVM_CHAIN_ID,NEXT_PUBLIC_EVM_NFT_CONTRACT_ADDRESS,NEXT_PUBLIC_ADMIN_ADDRESS,MAILGUN_PRIVATE_API_KEY,MAILGUN_API_DOMAIN,MAILGUN_FROM_EMAIL&build-command=vercel-build) (~$0/month)
+
+![Screenshot 2022-09-20 at 23 43 35](https://user-images.githubusercontent.com/2313704/191378068-9092a2a4-cd24-494c-b049-aaeeda4b310f.png)
+
+
