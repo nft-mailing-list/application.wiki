@@ -1,4 +1,4 @@
-Within the `README.md` of the application, we have included 1-click buttons to deploy software to the cloud; Heroku and Vercel.
+Within the `README.md` of the application, we have included 1-click buttons to deploy software to Heroku. Follow the instructions on this page if you want to deploy the database separately and have the frontend hosted elsewhere.
 
 ## Database
 
