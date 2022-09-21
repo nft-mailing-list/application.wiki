@@ -3,3 +3,8 @@
 </p>
 
 🎉 Welcome to the NFT-Mailing-List Project!
+
+| Page                                                                          	| Description                                                            	|
+|-------------------------------------------------------------------------------	|------------------------------------------------------------------------	|
+| [Deployment](https://github.com/nft-mailing-list/application/wiki/Deployment) 	| Instructions on how to deploy the application without Heroku one-click 	|
+| [Errors](https://github.com/nft-mailing-list/application/wiki/Errors)         	| Descriptions and fixes for common errors                               	|
