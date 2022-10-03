@@ -1,1 +1,0 @@
-A section to discuss ideas on how to grow your NFT mailing list community.
